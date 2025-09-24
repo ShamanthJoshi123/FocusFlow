@@ -2,7 +2,6 @@ from flask import Flask, jsonify
 from flask_pymongo import PyMongo
 from routes.tracker_routes import tracker_bp
 from routes.todo_routes import todo_bp
-from routes.reports_routes import reports_bp
 
 app = Flask(__name__)
 app.config["MONGO_URI"] = "mongodb://localhost:27017/focusflow"
@@ -19,7 +18,6 @@ def home():
 # Register blueprint
 app.register_blueprint(tracker_bp, url_prefix="/api/tracker")
 app.register_blueprint(todo_bp)
-app.register_blueprint(reports_bp, url_prefix='/api/reports')
 
 if __name__ == '__main__':
     print("Available Routes:")

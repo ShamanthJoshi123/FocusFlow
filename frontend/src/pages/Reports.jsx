@@ -8,6 +8,12 @@ import FocusVsDistractionChart from "../components/reports/FocusVsDistractionCha
 export default function Reports() {
   return (
     <main>
+      <div className="box mb-4 border-2 bg-amber-200 rounded-2xl">
+        <h2 className="p-4 text-gray-700ray">
+          ⚠️ Feature under Development...Please check out other features of the
+          app.
+        </h2>
+      </div>
       {/* Filter Bar */}
       <FilterBar />
 
@@ -43,6 +49,3 @@ export default function Reports() {
     </main>
   );
 }
-
-
-  

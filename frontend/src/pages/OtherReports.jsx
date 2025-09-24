@@ -8,9 +8,17 @@ import ActiveDaysSummary from "../components/OtherReports/ActiveDaysSummary";
 
 export default function OtherReports() {
   return (
-    <main className="p-4">
+    <main>
+      <div className="box mb-4 border-2 bg-amber-200 rounded-2xl">
+        <h2 className="p-4 text-gray-700ray">
+          ⚠️ Feature under Development...Please check out other features of the
+          app.
+        </h2>
+      </div>
       <div className="flex justify-between items-center mb-4">
-        <h1 className="text-2xl font-bold text-center flex-1">📈 Other Productivity Reports</h1>
+        <h1 className="text-2xl font-bold text-white text-center flex-1">
+          📈 Other Productivity Reports
+        </h1>
         <Link
           to="/reports"
           className="text-sm text-yellow-300 font-semibold hover:underline"
@@ -30,4 +38,3 @@ export default function OtherReports() {
     </main>
   );
 }
-

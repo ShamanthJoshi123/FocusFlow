@@ -3,7 +3,7 @@ export default function TrackedApps() {
     <div className="bg-cardblue text-black rounded-md p-4">
       <div className="flex justify-between items-center mb-2">
         <h3>🖥️ Tracked Apps</h3>
-        <button className="text-white bg-blue-600 px-2 py-1 rounded-md">
+        <button className="text-white bg-gray-800 px-2 py-1 rounded-md">
           + Add App
         </button>
       </div>

@@ -8,6 +8,7 @@ export default function Navbar() {
   const titleMap = {
     "/": "Dashboard",
     "/todo": "To-Do List",
+    "/pomodoro": "Pomodoro",
     "/reports": "Reports",
     "/app-control": "App Control",
   };
@@ -30,5 +31,3 @@ export default function Navbar() {
     </header>
   );
 }
-
-

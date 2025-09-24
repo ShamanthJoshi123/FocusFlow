@@ -2,6 +2,7 @@ import Sidebar from "./Sidebar";
 import Navbar from "./Navbar";
 import logo from "../assets/logo.png";
 import { Outlet } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 export default function MainLayout() {
   return (
@@ -10,7 +11,9 @@ export default function MainLayout() {
       <div className="flex">
         {/* Top-left Logo */}
         <div className="w-45 bg-logoblue flex items-center justify-center">
-          <img src={logo} alt="Logo" className="w-25 h-23" />
+          <Link to="/">
+            <img src={logo} alt="Logo" className="w-25 h-23" />
+          </Link>
         </div>
 
         {/* Top Navbar */}
@@ -29,8 +32,3 @@ export default function MainLayout() {
     </div>
   );
 }
-
-
-
-
-

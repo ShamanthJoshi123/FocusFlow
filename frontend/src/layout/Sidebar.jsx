@@ -4,6 +4,7 @@ import { useAuth } from "../context/AuthContext";
 const links = [
   { to: "/", label: "Dashboard" },
   { to: "/todo", label: "To-Do List" },
+  { to: "/pomodoro", label: "Pomodoro" },
   { to: "/reports", label: "Reports" },
   { to: "/app-control", label: "App Control" },
 ];
